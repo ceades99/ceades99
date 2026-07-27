@@ -37,6 +37,8 @@ GPA: 3.628 · Dean's Honors List
 
 ## 🚀 Projects
 
+### **Some projects are in hidden repositories for various reasons. If you have a question about a specific project that is not publicly avaliable, please inquire and I will share what I can.**
+
 **Assessing Online Purchase Probability Using Propensity Modeling**
 Built and compared neural network, regression, tree, and XGBoost models to predict checkout abandonment for an online retailer. Reduced the feature set from 259 to 31 attributes while achieving 76–78% test accuracy — 20 points above the null baseline.
 
